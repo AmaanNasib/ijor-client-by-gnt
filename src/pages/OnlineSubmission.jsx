@@ -14,9 +14,9 @@ const OnlineSubmission = () => {
     file: null,
   }), []);
 
-  const [formData, setFormData] = useState(initalFormData);
+  const [formData, setFormData] = useState(initalFormData)
 
-  const [formSubmitted, setFormSubmitted] = useState(false);
+  const [formSubmitted, setFormSubmitted] = useState(false)
 
   const [isFormSent, setIsFormSent] = useState(false);
   const [successMsg, setSuccessMsg] = useState("");
