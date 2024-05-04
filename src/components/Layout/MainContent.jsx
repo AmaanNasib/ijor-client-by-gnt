@@ -13,6 +13,7 @@ import ContactUs from '../../pages/ContactUs/ContactUs'
 import SpecialIssues from '../../pages/SpecialIssues'
 import PublicationEthics from '../../pages/PublicationEthics'
 import TopicsCovered from '../../pages/TopicsCovered'
+import PeerReviewPolicy from '../../pages/PeerReviewPolicy'
 
 const MainContent = ({style}) => {
   return (
@@ -29,6 +30,7 @@ const MainContent = ({style}) => {
         <Route path="indexing" element={<Indexing/>} />
         <Route path="special-issues" element={<SpecialIssues/>} />
         <Route path="publication-ethics" element={<PublicationEthics/>} />
+        <Route path="peer-review-process" element={<PeerReviewPolicy/>} />
         <Route path="topics-covered" element={<TopicsCovered/>} />
         <Route path="contact-us" element={<ContactUs/>} />
       </Routes>

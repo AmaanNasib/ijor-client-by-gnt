@@ -1,6 +1,5 @@
 import { ListItem, List, Stack, Typography } from "@mui/material";
 import React from "react";
-import { Link } from "react-router-dom";
 
 import downloadMenuItems from '../../data/downloadMenuItems.json'
 
@@ -30,7 +29,7 @@ const Downloads = () => {
           {downloadMenuItems.map((menu) => (
             <ListItem disablePadding key={menu.label}>
               <Typography variant={"body2"}>
-                <Link to={menu.link}>{menu.label}</Link>
+                <a target="_blank" href={menu.link}>{menu.label}</a>
               </Typography>
             </ListItem>
           ))}
